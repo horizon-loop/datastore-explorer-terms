@@ -7,7 +7,7 @@ title: License
 
 **Copyright © 2026 HorizonLoop. All rights reserved.**
 
-[Home](index.html) | [Terms & Conditions](terms.html) | [Privacy Policy](privacy-policy.html) | [Copyright](copyright.html)
+[Home](index.html) | [Terms & Conditions](terms.html) | [Privacy Policy](privacy-policy.html) | [Copyright](copyright.html) | [Third-Party Licenses](third-party-licenses.html)
 
 ---
 

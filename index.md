@@ -11,6 +11,7 @@ This site hosts the legal pages for the DataStore Explorer plugin for JetBrains 
 - [Terms & Conditions](terms.html)
 - [License](license.html)
 - [Copyright](copyright.html)
+- [Third-Party Licenses](third-party-licenses.html)
 
 ---
 

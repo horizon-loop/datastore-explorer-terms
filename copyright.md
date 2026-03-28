@@ -4,7 +4,7 @@ title: Copyright
 ---
 
 # Copyright
-[Home](index.html) | [Terms & Conditions](terms.html) | [Privacy Policy](privacy-policy.html) | [License](license.html)
+[Home](index.html) | [Terms & Conditions](terms.html) | [Privacy Policy](privacy-policy.html) | [License](license.html) | [Third-Party Licenses](third-party-licenses.html)
 
 ---
 

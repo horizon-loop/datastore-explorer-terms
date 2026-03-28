@@ -11,7 +11,7 @@ Plugin ID: `com.horizonloop.idea.plugin.datastoreexplorer`
 **Effective Date:** March 27, 2026
 **Last Updated:** March 27, 2026
 
-[Home](index.html) | [Privacy Policy](privacy-policy.html) | [License](license.html) | [Copyright](copyright.html)
+[Home](index.html) | [Privacy Policy](privacy-policy.html) | [License](license.html) | [Copyright](copyright.html) | [Third-Party Licenses](third-party-licenses.html)
 
 ---
 
